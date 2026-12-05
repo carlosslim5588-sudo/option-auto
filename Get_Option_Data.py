@@ -7,9 +7,9 @@ from io import StringIO
 from datetime import datetime, timedelta, timezone
 import pandas as pd
 import numpy as np
-
-import io
 import sys
+import io
+
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.chrome.options import Options
