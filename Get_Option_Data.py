@@ -1,14 +1,15 @@
 # --- 2026/11/4 ---　　PC版（CSV複数_DB前処理Tool.py）と完全一致のDATAが得られること確認済み。
 # https://github.com/　版は取得できない場合の待機時間を設けていることのみ違う。　　
-# ここを変更して　期限を延ばす！！　2026/11/4
+# ここを変更して　期限を延ばす！！　2026/12/5
 
 import time
 from io import StringIO
 from datetime import datetime, timedelta, timezone
 import pandas as pd
 import numpy as np
-import sys
+
 import io
+import sys
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.chrome.options import Options
